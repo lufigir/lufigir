@@ -30,7 +30,7 @@
   </div>
 
   <samp>
-    <a href="https://felipego.com/" target="_blank">More about me</a>
+    <a href="https://lufigir.com/" target="_blank">More about me</a>
   </samp>
 
 </div>
